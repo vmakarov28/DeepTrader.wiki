@@ -1,6 +1,6 @@
 ## The 31 Technical Features Used by the Model
 
-The neural network looks at **31 different features** every 15 minutes to decide whether the stock is likely to go up or down in the next ~5 hours. Here's what each one means and what it tells the model:
+The neural network looks at **31 different features** every 15 minutes to decide whether the stock is likely to go up or down in the next ~5 hours. Here's what each one is and what it means:
 
 ### Basic Price & Volume (Raw Market Data)
 1. **close** — Current closing price of the stock  
